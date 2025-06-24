@@ -1,0 +1,2 @@
+# Find files by name (case insensitive)
+find . -iname "*$1*" 2>/dev/null
