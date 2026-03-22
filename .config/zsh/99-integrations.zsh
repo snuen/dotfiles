@@ -9,7 +9,7 @@ fi
 if command -v fzf &> /dev/null; then
     # Key bindings for fzf
     source <(fzf --zsh) 2>/dev/null || true
-    
+
     # Custom fzf options
     export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border'
     export FZF_CTRL_T_OPTS="--preview 'cat {}' --preview-window down:3:hidden:wrap --bind '?:toggle-preview'"
@@ -29,9 +29,9 @@ fi
 
 # starship prompt (if installed and preferred over custom prompt)
 # Uncomment the following line if you want to use starship instead of the custom prompt
-# if command -v starship &> /dev/null; then
-#     eval "$(starship init zsh)"
-# fi
+if command -v starship &> /dev/null; then
+    eval "$(starship init zsh)"
+fi
 
 # Additional completions from Homebrew (if available)
 if [[ -d /opt/homebrew/share/zsh-completions ]]; then
