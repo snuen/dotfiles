@@ -46,3 +46,12 @@ znap source <github-user>/<repo>
 ## Custom functions
 
 Autoloaded from `.config/zsh/functions/`: `extract`, `ff`, `mkcd`.
+
+## Claude Code installations
+
+There are two `claude` binaries on this machine:
+
+- `/Applications/cmux.app/Contents/Resources/bin/claude` — bundled with cmux, updated with cmux
+- `/Users/sungjoonpark/.local/bin/claude` — standalone CLI install (e.g. via npm)
+
+The cmux one currently takes precedence in PATH. Having both can cause version drift. Consider keeping only one; remove the standalone with `rm ~/.local/bin/claude` if cmux is preferred.
