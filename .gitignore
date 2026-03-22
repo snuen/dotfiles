@@ -21,6 +21,7 @@ Thumbs.db
 *.log
 .env
 .env.local
+.config/zsh/local.zsh
 
 # IDE
 .vscode/
