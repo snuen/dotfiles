@@ -10,6 +10,7 @@ export LC_ALL="en_US.UTF-8"
 
 # PATH modifications
 export PATH="/opt/homebrew/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
