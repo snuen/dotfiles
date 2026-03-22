@@ -8,7 +8,7 @@ fi
 # fzf integration (if installed)
 if command -v fzf &> /dev/null; then
     # Key bindings for fzf
-    source <(fzf --zsh) 2>/dev/null || true
+    znap eval fzf 'fzf --zsh'
 
     # Custom fzf options
     export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border'
@@ -18,19 +18,18 @@ fi
 
 # direnv integration (if installed)
 if command -v direnv &> /dev/null; then
-    eval "$(direnv hook zsh)"
+    znap eval direnv 'direnv hook zsh'
 fi
 
 # zoxide integration (if installed) - better cd
 if command -v zoxide &> /dev/null; then
-    eval "$(zoxide init zsh)"
+    znap eval zoxide 'zoxide init zsh'
     alias cd="z"
 fi
 
 # starship prompt (if installed and preferred over custom prompt)
-# Uncomment the following line if you want to use starship instead of the custom prompt
 if command -v starship &> /dev/null; then
-    eval "$(starship init zsh)"
+    znap eval starship 'starship init zsh'
 fi
 
 # Additional completions from Homebrew (if available)

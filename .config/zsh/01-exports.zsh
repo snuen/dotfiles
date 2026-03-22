@@ -18,7 +18,7 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Mise (if using for version management)
 if command -v mise &> /dev/null; then
-    eval "$(mise activate zsh)"
+    znap eval mise 'mise activate zsh'
 fi
 
 # Custom function path
